@@ -91,7 +91,7 @@
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(items)); } catch (e) {} };
   const info = (it) => {
     const d = drw(it.no);
-    if (it.k === 'coffret') return { name: `N°${d.no} ${d.fr} Coffret`, sub: `${d.concern} · 5단계 세트`, price: COFFRET_PRICE, img: 'assets/img/pkg-coffret.jpg', set: true };
+    if (it.k === 'coffret') return { name: `N°${d.no} ${d.fr} Coffret`, sub: `${d.concern} · 5단계 세트`, price: COFFRET_PRICE, img: 'assets/img/pkg-coffret.jpg?v=20261202', set: true };
     const c = cat(it.k);
     return { name: `ARCANA N°${d.no} ${c.fr}`, sub: `${c.ko} · ${c.vol} · ${d.concern}`, price: c.price, img: `assets/img/bottle/${c.key}.webp` };
   };
@@ -154,7 +154,7 @@
     const target = matchMedia('(max-width: 760px)').matches ? document.querySelector('.tabbar [data-tab="cab"]') : $('#cabOpen');
     if (src && target) {
       const a = src.getBoundingClientRect(), b = target.getBoundingClientRect();
-      const g = document.createElement('img'); g.className = 'cab-fly'; g.src = k === 'coffret' ? 'assets/img/pkg-coffret.jpg' : `assets/img/bottle/${k}.webp`;
+      const g = document.createElement('img'); g.className = 'cab-fly'; g.src = k === 'coffret' ? 'assets/img/pkg-coffret.jpg?v=20261202' : `assets/img/bottle/${k}.webp`;
       g.style.left = a.left + a.width / 2 - 24 + 'px'; g.style.top = a.top - 30 + 'px'; document.body.appendChild(g);
       requestAnimationFrame(() => { g.style.transform = `translate(${b.left + b.width / 2 - (a.left + a.width / 2)}px, ${b.top - a.top + 30}px) scale(.3)`; g.style.opacity = '.2'; });
       setTimeout(() => { g.remove(); target.classList.add('is-bump'); setTimeout(() => target.classList.remove('is-bump'), 500); }, 750);
