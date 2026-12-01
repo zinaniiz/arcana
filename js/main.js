@@ -339,10 +339,10 @@
   /* 표본 카드: 실제 카드 디자인 (앞 · 일러스트 · 뒤) — 누를 때마다 다음 면으로 */
   const HERB = [
     { no: '00', fr: 'Onagre', ko: '달맞이꽃', ord: '本' },
-    { no: '01', fr: 'Mûrier Blanc', ko: '화이트 멀베리', ord: '壹' },
-    { no: '02', fr: 'Églantine', ko: '로즈힙', ord: '貳' },
-    { no: '03', fr: 'Fleur de Sureau', ko: '엘더플라워', ord: '參' },
-    { no: '04', fr: 'Trémelle', ko: '트레멜라', ord: '肆' },
+    { no: '01', fr: 'Mûrier Blanc', ko: '화이트 뽕나무', ord: '章' },
+    { no: '02', fr: 'Églantine', ko: '로즈힙', ord: '果' },
+    { no: '03', fr: 'Fleur de Sureau', ko: '엘더플라워', ord: '花' },
+    { no: '04', fr: 'Trémelle', ko: '트레멜라', ord: '菌' },
   ];
   const FACES = ['front', 'art', 'back'];
   $('#specimens').innerHTML = HERB.map((s) => `

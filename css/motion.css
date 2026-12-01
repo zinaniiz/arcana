@@ -245,7 +245,7 @@ html { background: #FBF9F4; }
 .herb-hero img { display: block; width: 100%; aspect-ratio: 3 / 1.25; object-fit: cover; object-position: center 40%; }
 .specimens { grid-template-columns: repeat(5, 1fr) !important; gap: 18px !important; background: none !important; padding: 0 !important; box-shadow: none !important; }
 .spec--card { aspect-ratio: auto !important; display: flex; flex-direction: column; gap: 12px; padding: 0 !important; border: 0; background: none !important; box-shadow: none !important; cursor: pointer; perspective: 1000px; }
-.spec__stack { position: relative; display: block; width: 100%; aspect-ratio: 425 / 678; filter: drop-shadow(0 18px 22px rgba(80,60,30,.12)); transition: transform .9s var(--spring); transform-style: preserve-3d; }
+.spec__stack { position: relative; display: block; width: 100%; aspect-ratio: 176 / 260; filter: drop-shadow(0 18px 22px rgba(80,60,30,.12)); transition: transform .9s var(--spring); transform-style: preserve-3d; }
 .spec__face { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .7s var(--ease-out); }
 .spec__face.is-on { opacity: 1; }
 .spec--card:hover .spec__stack { transform: translateY(-6px) rotate(-.6deg); }
@@ -889,7 +889,7 @@ html body .sechead__sub:not(.en-cap) { font-family: var(--pt) !important; font-s
 html body .specimens { display: flex !important; flex-wrap: nowrap !important; gap: 18px !important; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; padding: 4px 0 14px !important; }
 html body .specimens::-webkit-scrollbar { display: none; }
 html body .specimens > .spec--card { flex: 0 0 calc((100% - 72px) / 5); width: calc((100% - 72px) / 5); min-width: 0; scroll-snap-align: start; }
-.spec--card .spec__stack { width: 100% !important; aspect-ratio: 425 / 678 !important; }
+.spec--card .spec__stack { width: 100% !important; aspect-ratio: 176 / 260 !important; }
 .spec__meta { height: 22px; }
 .spec__meta span { font-size: 13px !important; letter-spacing: .14em !important; }
 .specimens-hint { display: none; }
